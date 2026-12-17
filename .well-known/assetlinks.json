@@ -1,1 +1,14 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cl.vorax2009.micalendario",
+      "sha256_cert_fingerprints": [
+        "4E:5B:8D:55:4F:90:E1:89:EC:D1:BC:24:8D:1E:7C:4B:A8:85:7C:B7:61:62:52:3A:0A:F2:E3:4A:EB:83:FE:64"
+      ]
+    }
+  }
+]
